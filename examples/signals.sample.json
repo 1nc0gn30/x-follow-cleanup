@@ -1,0 +1,67 @@
+{
+  "9000": {
+    "likes_on_your_posts": 0,
+    "signals_complete": true
+  },
+  "1001": {
+    "likes_on_your_posts": 0,
+    "replies_on_your_posts": 0,
+    "reposts_of_your_posts": 0,
+    "quotes_of_your_posts": 0,
+    "unprompted_mentions": 0,
+    "unprompted_replies": 0,
+    "prompted_replies": 0,
+    "dms_from_them": 0,
+    "signals_complete": true
+  },
+  "1002": {
+    "likes_on_your_posts": 3,
+    "replies_on_your_posts": 1,
+    "unprompted_replies": 1,
+    "signals_complete": true
+  },
+  "1003": {
+    "dms_from_them": 2,
+    "signals_complete": true
+  },
+  "1004": {
+    "likes_on_your_posts": 0,
+    "replies_on_your_posts": 0,
+    "reposts_of_your_posts": 0,
+    "quotes_of_your_posts": 0,
+    "unprompted_mentions": 0,
+    "unprompted_replies": 0,
+    "prompted_replies": 0,
+    "dms_from_them": 0,
+    "signals_complete": true
+  },
+  "1005": {
+    "replies_on_your_posts": 3,
+    "unprompted_replies": 0,
+    "prompted_replies": 3,
+    "signals_complete": true
+  },
+  "1006": {
+    "signals_complete": true
+  },
+  "1007": {
+    "signals_complete": true
+  },
+  "1008": {
+    "signals_complete": true
+  },
+  "1009": {
+    "signals_complete": false
+  },
+  "1010": {
+    "likes_on_your_posts": 0,
+    "replies_on_your_posts": 0,
+    "reposts_of_your_posts": 0,
+    "quotes_of_your_posts": 0,
+    "unprompted_mentions": 0,
+    "unprompted_replies": 0,
+    "prompted_replies": 0,
+    "dms_from_them": 0,
+    "signals_complete": true
+  }
+}

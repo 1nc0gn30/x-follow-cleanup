@@ -1,0 +1,29 @@
+[
+  {
+    "account_id": "2002",
+    "username": "blank_egg",
+    "suggestion": "remove",
+    "reasons": [
+      "default avatar",
+      "no posts",
+      "empty bio"
+    ],
+    "automatic": false,
+    "score": 5
+  },
+  {
+    "account_id": "2003",
+    "username": "x7k2p9q1",
+    "suggestion": "block",
+    "reasons": [
+      "default avatar",
+      "no posts",
+      "spammy bio",
+      "follows many accounts and has few followers",
+      "very new account",
+      "handle looks auto-generated"
+    ],
+    "automatic": false,
+    "score": 11
+  }
+]

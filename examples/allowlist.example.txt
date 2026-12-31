@@ -1,0 +1,4 @@
+# Handles you never want this kit to suggest unfollowing.
+# One handle per line. @ is optional.
+trusted_peer
+family_notes

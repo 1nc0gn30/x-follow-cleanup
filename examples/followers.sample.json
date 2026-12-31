@@ -1,0 +1,74 @@
+[
+  {
+    "id": "9000",
+    "username": "sample_self",
+    "name": "Sample Self",
+    "description": "Synthetic owner account for the sample run.",
+    "profile_image_url": "https://example.invalid/avatar/sample_self.jpg",
+    "default_profile_image": false,
+    "tweet_count": 120,
+    "followers_count": 40,
+    "following_count": 11,
+    "created_at": "2019-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "1001",
+    "username": "trusted_peer",
+    "name": "Trusted Peer",
+    "description": "Keeps in touch.",
+    "profile_image_url": "https://example.invalid/avatar/trusted_peer.jpg",
+    "default_profile_image": false,
+    "tweet_count": 88,
+    "followers_count": 210,
+    "following_count": 180,
+    "created_at": "2018-02-02T00:00:00.000Z"
+  },
+  {
+    "id": "1002",
+    "username": "engaged_liker",
+    "name": "Engaged Liker",
+    "description": "Reads and likes posts.",
+    "profile_image_url": "https://example.invalid/avatar/engaged_liker.jpg",
+    "default_profile_image": false,
+    "tweet_count": 54,
+    "followers_count": 90,
+    "following_count": 70,
+    "created_at": "2020-06-01T00:00:00.000Z"
+  },
+  {
+    "id": "2001",
+    "username": "real_reader",
+    "name": "Real Reader",
+    "description": "Writes about local trails.",
+    "profile_image_url": "https://example.invalid/avatar/real_reader.jpg",
+    "default_profile_image": false,
+    "tweet_count": 42,
+    "followers_count": 80,
+    "following_count": 90,
+    "created_at": "2020-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "2002",
+    "username": "blank_egg",
+    "name": "blank_egg",
+    "description": "",
+    "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+    "default_profile_image": true,
+    "tweet_count": 0,
+    "followers_count": 3,
+    "following_count": 12,
+    "created_at": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "2003",
+    "username": "x7k2p9q1",
+    "name": "x7k2p9q1",
+    "description": "Claim your airdrop now. WhatsApp +000 crypto giveaway",
+    "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+    "default_profile_image": true,
+    "tweet_count": 0,
+    "followers_count": 2,
+    "following_count": 1800,
+    "created_at": "2026-12-01T00:00:00.000Z"
+  }
+]

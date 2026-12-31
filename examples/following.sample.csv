@@ -1,0 +1,3 @@
+id,username,name,follows_you,you_follow,is_company,is_hiring_target,in_group_chat
+1004,quiet_oneway,Quiet One Way,false,true,false,false,false
+1002,engaged_liker,Engaged Liker,true,true,false,false,false

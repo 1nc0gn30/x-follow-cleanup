@@ -1,0 +1,101 @@
+[
+  {
+    "account_id": "9000",
+    "username": "sample_self",
+    "name": "Sample Self",
+    "category": "KEEP_PROTECTED",
+    "reason": "Own account; never unfollow, remove, or block yourself.",
+    "follows_you": true,
+    "reciprocity_score": 0
+  },
+  {
+    "account_id": "1001",
+    "username": "trusted_peer",
+    "name": "Trusted Peer",
+    "category": "KEEP_PROTECTED",
+    "reason": "On the protected allowlist.",
+    "follows_you": true,
+    "reciprocity_score": 0
+  },
+  {
+    "account_id": "1002",
+    "username": "engaged_liker",
+    "name": "Engaged Liker",
+    "category": "KEEP_ENGAGED",
+    "reason": "They have engaged with you: 3 like(s) on your posts, 1 unprompted reply(ies).",
+    "follows_you": true,
+    "reciprocity_score": 4
+  },
+  {
+    "account_id": "1003",
+    "username": "dm_friend",
+    "name": "DM Friend",
+    "category": "KEEP_ENGAGED",
+    "reason": "They have engaged with you: 2 DM(s).",
+    "follows_you": false,
+    "reciprocity_score": 2
+  },
+  {
+    "account_id": "1004",
+    "username": "quiet_oneway",
+    "name": "Quiet One Way",
+    "category": "CANDIDATE",
+    "reason": "One-sided relationship: you follow them, they do not follow you back, and they have never liked, replied, reposted, quoted, mentioned, or DM'd.",
+    "follows_you": false,
+    "reciprocity_score": 0
+  },
+  {
+    "account_id": "1005",
+    "username": "tag_only_replier",
+    "name": "Tag Only Replier",
+    "category": "USER_DECIDES",
+    "reason": "They only replied after you tagged, mentioned, or boosted them. Prompted replies do not count as reciprocity.",
+    "follows_you": false,
+    "reciprocity_score": 0
+  },
+  {
+    "account_id": "1006",
+    "username": "acme_jobs",
+    "name": "Acme Jobs",
+    "category": "USER_DECIDES",
+    "reason": "Company or brand account with no recorded engagement; review before any change.",
+    "follows_you": false,
+    "reciprocity_score": 0
+  },
+  {
+    "account_id": "1007",
+    "username": "group_pal",
+    "name": "Group Pal",
+    "category": "USER_DECIDES",
+    "reason": "Group-chat member with no public engagement on your posts; mixed signals, so you decide.",
+    "follows_you": true,
+    "reciprocity_score": 0
+  },
+  {
+    "account_id": "1008",
+    "username": "mutual_silent",
+    "name": "Mutual Silent",
+    "category": "USER_DECIDES",
+    "reason": "They follow you back but have never engaged, mentioned, or DM'd; review before unfollowing.",
+    "follows_you": true,
+    "reciprocity_score": 0
+  },
+  {
+    "account_id": "1009",
+    "username": "incomplete_scan",
+    "name": "Incomplete Scan",
+    "category": "USER_DECIDES",
+    "reason": "Engagement signals are incomplete; when in doubt, keep.",
+    "follows_you": false,
+    "reciprocity_score": 0
+  },
+  {
+    "account_id": "1010",
+    "username": "connect_lurker",
+    "name": "Connect Lurker",
+    "category": "CANDIDATE",
+    "reason": "One-sided relationship: you follow them, they do not follow you back, and they have never liked, replied, reposted, quoted, mentioned, or DM'd.",
+    "follows_you": false,
+    "reciprocity_score": 0
+  }
+]

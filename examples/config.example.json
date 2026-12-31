@@ -1,0 +1,14 @@
+{
+  "min_unprompted_engagements": 1,
+  "count_likes_as_engagement": true,
+  "prompted_counts_as_reciprocity": false,
+  "mutual_follow_without_engagement": "user_decides",
+  "daily_unfollow_cap": 15,
+  "daily_follower_action_cap": 10,
+  "min_spacing_minutes": 5,
+  "follower_flag_min_score": 3,
+  "follower_block_min_score": 6,
+  "new_account_days": 30,
+  "mass_follow_following_min": 500,
+  "mass_follow_followers_max": 20
+}

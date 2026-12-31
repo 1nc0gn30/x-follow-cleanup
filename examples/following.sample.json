@@ -1,0 +1,72 @@
+[
+  {
+    "id": "9000",
+    "username": "sample_self",
+    "name": "Sample Self",
+    "follows_you": false,
+    "you_follow": true
+  },
+  {
+    "id": "1001",
+    "username": "trusted_peer",
+    "name": "Trusted Peer",
+    "follows_you": true
+  },
+  {
+    "id": "1002",
+    "username": "engaged_liker",
+    "name": "Engaged Liker",
+    "follows_you": true
+  },
+  {
+    "id": "1003",
+    "username": "dm_friend",
+    "name": "DM Friend",
+    "follows_you": false
+  },
+  {
+    "id": "1004",
+    "username": "quiet_oneway",
+    "name": "Quiet One Way",
+    "follows_you": false
+  },
+  {
+    "id": "1005",
+    "username": "tag_only_replier",
+    "name": "Tag Only Replier",
+    "follows_you": false
+  },
+  {
+    "id": "1006",
+    "username": "acme_jobs",
+    "name": "Acme Jobs",
+    "follows_you": false,
+    "is_company": true,
+    "is_hiring_target": true
+  },
+  {
+    "id": "1007",
+    "username": "group_pal",
+    "name": "Group Pal",
+    "follows_you": true,
+    "in_group_chat": true
+  },
+  {
+    "id": "1008",
+    "username": "mutual_silent",
+    "name": "Mutual Silent",
+    "follows_you": true
+  },
+  {
+    "id": "1009",
+    "username": "incomplete_scan",
+    "name": "Incomplete Scan",
+    "follows_you": false
+  },
+  {
+    "id": "1010",
+    "username": "connect_lurker",
+    "name": "Connect Lurker",
+    "follows_you": false
+  }
+]
